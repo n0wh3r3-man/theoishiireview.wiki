@@ -19,7 +19,10 @@ When reporting a problem, please say which iPhone and iOS version you are on, an
 ## Frequently Asked Questions
 
 **Does it work without a signal?**
-Yes. The whole guide is inside the app — no account, no server, no network. That is the point: it is for standing on a street at 20:15 wondering where to eat.
+Yes, for any city you have already opened. The city list and the first city ship inside the app; opening a new city downloads it once, and after that it is yours offline for good. That is the point: it is for standing on a street at 20:15 wondering where to eat.
+
+**Which cities are in it?**
+Barcelona, London, Madrid and Paris. The first time you open one that is not already on your phone, it downloads — a few seconds on any connection — and then it is there for good.
 
 **Where is my data kept?**
 On your device, and nowhere else. See the [Privacy Policy](Privacy-Policy).
@@ -39,8 +42,14 @@ When the guide is updated, a place can leave it — it closed, or we removed it.
 **Why is there no dark mode?**
 The app is designed as one thing: warm paper, black ink, one red. A dark version would be a different design rather than the same one at night, and doing it badly is worse than not doing it.
 
-**Which cities are covered?**
-Barcelona, to start with. The app is built for more, and cities appear as they are ready — a half-filled city is worse than no city.
+**When do new cities appear?**
+As they are ready. A half-filled city is worse than no city, so one shows up only when there is enough in it to be worth the trip.
 
 **Can I suggest a place?**
 Please do, by [email](mailto:info@nowhereman.eu). We go, we pay, and if it is good it goes in.
+
+## Support the guide
+
+The Oishii Review is free, with no ads and no tracking. Every meal in it was paid for. If it saved you from a bad dinner, a donation helps:
+
+[![Donate with PayPal button](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif "PayPal - The safer, easier way to pay online!")](https://www.paypal.com/donate/?hosted_button_id=W48JKCX5UXTBN)

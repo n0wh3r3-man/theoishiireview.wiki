@@ -8,7 +8,9 @@ The short version: **The Oishii Review works entirely on your device and collect
 
 ## Collection and Use
 
-We do not collect, store or transmit any personal information. The app has no user accounts, no analytics, no advertising and no tracking of any kind. It requires no sign-in and no network connection to work.
+We do not collect, store or transmit any personal information. The app has no user accounts, no analytics, no advertising and no tracking of any kind, and nothing to sign in to.
+
+The only request the app ever makes is for a city's places, the first time you open that city. See "The Guide Itself" below.
 
 ## What You Save
 
@@ -24,7 +26,9 @@ Your location is never stored and never sent anywhere. It is read, used to draw 
 
 ## The Guide Itself
 
-The restaurant guide — the places, the write-ups, the photographs — ships inside the app. Reading it involves no request to us or to anyone else, which is why it works with no signal.
+The city list, and the first city, ship inside the app. Opening a city you already have involves no request to anyone, which is why the guide works with no signal.
+
+Opening a city for the first time downloads that city's places from our public files on GitHub. That request carries nothing about you beyond what any web request unavoidably carries — your device's IP address and the file being asked for, which GitHub handles under its own privacy statement. We receive nothing, we log nothing, and we cannot tell who asked. Once a city is downloaded it is kept, so it is asked for once and never again.
 
 ## Sharing Your Information
 
