@@ -27,6 +27,11 @@ The files are generated, never edited by hand. From the app repo:
 swift run --package-path Packages/Oishii oishii-build SampleContent/places.csv --split ../theoishiireview.wiki --base-url "https://raw.githubusercontent.com/wiki/n0wh3r3-man/theoishiireview/"
 ```
 
+While the content is still the invented sample, that command refuses to run and
+names the rows it is refusing over. Adding `--allow-placeholder` builds anyway,
+for the simulator — a feed built that way should not be pushed here, because
+this is what readers' phones download.
+
 That writes every city and the index into the wiki. The app also carries the
 index and Barcelona inside it, so copy those two across:
 
@@ -46,3 +51,9 @@ to reach anybody.
 The cities are real. The restaurants are invented, and so are the verdicts,
 the scores and the write-ups — placeholder data so the app can be built and
 looked at across four cities. **It must be replaced before release.**
+
+That is enforced rather than remembered: every one of those rows is marked in
+the spreadsheet's `placeholder` column, and the build refuses to write a feed
+containing one unless it is explicitly told to. The rows lose the mark as they
+are replaced with real entries, and the guard goes quiet on its own once the
+last one has.
