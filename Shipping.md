@@ -46,6 +46,14 @@ which is why there is no script for this.
 - **Location usage description**, for the map and the walking-distance filter.
   When-in-use, low accuracy, nothing stored or sent.
 
+## URLs App Store Connect asks for
+
+| Field | URL |
+| --- | --- |
+| Privacy Policy URL | `https://github.com/n0wh3r3-man/theoishiireview/wiki/Privacy-Policy` |
+| Support URL | `https://github.com/n0wh3r3-man/theoishiireview/wiki/Support` |
+| Marketing URL (optional) | `https://github.com/n0wh3r3-man/theoishiireview/wiki` |
+
 ## Regenerating things
 
 ```bash
@@ -63,5 +71,4 @@ waiting to happen and unreadable in a diff, while `project.yml` is neither.
 - **No real content.** One example place. Fill in the five real ones before
   judging the house-style numbers.
 - **No host for full-size photographs.**
-- **No privacy policy**, which App Store submission requires.
-- **No screenshots or store metadata.**
+- **Screenshots and store metadata.**

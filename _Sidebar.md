@@ -1,6 +1,11 @@
 ### The Oishii Review
 
 - [Home](Home)
+- [Support](Support)
+- [Privacy Policy](Privacy-Policy)
+
+**Working on it**
+
 - [Architecture](Architecture)
 - [Content pipeline](Content-pipeline)
 - [Design system](Design-system)
