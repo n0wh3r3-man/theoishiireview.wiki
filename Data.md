@@ -46,6 +46,26 @@ nobody touched shows no diff at all.
 GitHub serves these with a five-minute cache, so a change takes a few minutes
 to reach anybody.
 
+## A place written down on the phone
+
+The app can capture a visit — what it was, where, what was ordered, the bill,
+the verdict and the four scores — and export it as a folder of JSON with the
+photographs beside it. That export is read by the same build:
+
+```bash
+swift run --package-path Packages/Oishii oishii-build places.csv --drafts ./exported --photos-out ./originals --split ../theoishiireview.wiki --base-url "https://raw.githubusercontent.com/wiki/n0wh3r3-man/theoishiireview/"
+```
+
+Drafts are read after the spreadsheet, so a captured visit lands in a city the
+sheet already described and does not overwrite what the sheet researched —
+opening hours, price tier. One that is not finished enough to publish is named
+and left out rather than half-converted, and a draft never launches a city on
+its own.
+
+**Nothing reaches this wiki without passing through that step.** The app cannot
+write the guide; a captured visit is the reader's own record until somebody
+reads it on a Mac and builds it in.
+
 ## The content in them right now is not real
 
 The cities are real. The restaurants are invented, and so are the verdicts,
