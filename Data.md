@@ -49,8 +49,9 @@ to reach anybody.
 ## A place written down on the phone
 
 The app can capture a visit — what it was, where, what was ordered, the bill,
-the verdict and the four scores — and export it as a folder of JSON with the
-photographs beside it. That export is read by the same build:
+the verdict and the four scores — and send it by email: a zip of JSON with the
+photographs beside it, attached to a mail sent from the person's own account.
+Unzip it and the same build reads it:
 
 ```bash
 swift run --package-path Packages/Oishii oishii-build places.csv --drafts ./exported --photos-out ./originals --split ../theoishiireview.wiki --base-url "https://raw.githubusercontent.com/wiki/n0wh3r3-man/theoishiireview/"
